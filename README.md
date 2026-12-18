@@ -16,9 +16,9 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 ---
 
 ## Preview
-![1](https://raw.githubusercontent.com/ZeinHaffei/Interactive-MNIST/main/assets/1.png)
+![1](https://raw.githubusercontent.com/zeinalhaffei/Interactive-MNIST/main/assets/1.png)
 
-![5](https://raw.githubusercontent.com/ZeinHaffei/Interactive-MNIST/main/assets/5.png)
+![5](https://raw.githubusercontent.com/zeinalhaffei/Interactive-MNIST/main/assets/5.png)
 
 ---
 
@@ -27,7 +27,7 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 1. **Clone this repo:**
 
    ```bash
-   git clone https://github.com/ZeinHaffei/mnist-live-predictor.git
+   git clone https://github.com/zeinalhaffei/mnist-live-predictor.git
    cd mnist-live-predictor
    ```
 
@@ -92,7 +92,7 @@ See [`requirements.txt`](requirements.txt) for details.
 
 ## Author
 
-- [Zein Al Haffei](https://github.com/ZeinHaffei)
+- [Zein Al Haffei](https://github.com/zeinalhaffei)
 
 ---
 
@@ -101,6 +101,4 @@ See [`requirements.txt`](requirements.txt) for details.
 This project is licensed under the [MIT License](LICENSE).
 
 ---
-
-*Inspired by neural network visualizations and interactive AI demos!*
 
