@@ -28,7 +28,7 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 
    ```bash
    git clone https://github.com/zeinalhaffei/Interactive-MNIST.git
-   cd mnist-live-predictor
+   cd Interactive-MNIST
    ```
 
 2. **Install dependencies:**
