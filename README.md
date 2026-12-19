@@ -90,15 +90,3 @@ See [`requirements.txt`](requirements.txt) for details.
 
 ---
 
-## Author
-
-- [Zein Al Haffei](https://github.com/zeinalhaffei)
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
